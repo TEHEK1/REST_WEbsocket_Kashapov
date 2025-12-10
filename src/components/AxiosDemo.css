@@ -1,0 +1,137 @@
+.axios-demo {
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.axios-demo h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.demo-info {
+  background-color: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.demo-info p {
+  margin: 0 0 10px;
+  color: #1565c0;
+}
+
+.demo-info ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.demo-info li {
+  margin: 5px 0;
+  color: #333;
+}
+
+.demo-info .hint {
+  font-style: italic;
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.demo-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.fetch-btn {
+  padding: 12px 24px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.fetch-btn:hover:not(:disabled) {
+  background-color: #1976D2;
+}
+
+.fetch-btn:disabled {
+  background-color: #90CAF9;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  padding: 12px 24px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background-color: #f57c00;
+}
+
+.cancel-btn:disabled {
+  background-color: #ffcc80;
+  cursor: not-allowed;
+}
+
+.status-message {
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.status-message.error {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #ef9a9a;
+}
+
+.status-message.cancelled {
+  background-color: #fff3e0;
+  color: #e65100;
+  border: 1px solid #ffcc80;
+}
+
+.axios-users-list {
+  margin-top: 20px;
+}
+
+.axios-users-list h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.axios-user-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 15px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.axios-user-item .user-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.axios-user-item .user-email {
+  color: #666;
+}

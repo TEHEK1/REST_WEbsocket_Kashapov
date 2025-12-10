@@ -1,0 +1,15 @@
+.current-task {
+  background-color: #f0f0f0;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.current-task h3 {
+  margin-top: 0;
+  color: #555;
+}
+
+.current-task p {
+  margin: 5px 0;
+  color: #333;
+}
